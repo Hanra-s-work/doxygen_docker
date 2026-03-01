@@ -6,7 +6,7 @@
 ##
 
 # Use a base image with necessary dependencies
-FROM fedora:35
+FROM fedora:45
 
 # The environment setup
 ENV LANG=en_US.UTF-8 \
